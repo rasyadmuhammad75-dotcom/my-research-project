@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MD2 Pineapple Maturation: Calculus in Agro-Product Tech</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- KaTeX for Beautiful Math -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"></script>
+    <!-- FontAwesome for beautiful agricultural icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
+
+    <!-- Top Navigation Header -->
+    <header class="bg-gradient-to-r from-emerald-800 via-emerald-700 to-teal-800 text-white shadow-md py-4 px-6 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <div class="bg-amber-400 p-2.5 rounded-xl shadow-inner text-emerald-950">
+                    <i class="fa-solid fa-seedling text-2xl animate-bounce"></i>
+                </div>
+                <div>
+                    <span class="text-xs font-semibold tracking-wider uppercase text-amber-300">SFP: Agro Product Technology</span>
+                    <h1 class="text-xl md:text-2xl font-bold tracking-tight">MD2 Pineapple Sugar Maturation & Calculus Simulator</h1>
+                </div>
+            </div>
+            <div class="flex items-center gap-2 text-xs md:text-sm bg-emerald-900/50 px-4 py-2 rounded-full border border-emerald-600/30">
+                <span class="inline-block w-2.5 h-2.5 rounded-full bg-amber-400 animate-pulse"></span>
+                <span>Module: Bio-mathematical Systems & Post-Harvest Physiology</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 md:px-6 py-8 flex-1 w-full grid grid-cols-1 lg:grid-cols-12 gap-8">
+        
+        <!-- Left Column: Scientific Background, Formulas & Analysis -->
+        <section class="lg:col-span-5 flex flex-col gap-6">
+            
+            <!-- Bioscience Scenario Overview Card -->
+            <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-100 relative overflow-hidden">
+                <div class="absolute -right-12 -top-12 w-32 h-32 bg-emerald-50 rounded-full -z-0 opacity-60"></div>
+                <div class="relative z-10">
+                    <div class="flex items-center gap-2 text-emerald-700 mb-3">
+                        <i class="fa-solid fa-microscope text-lg"></i>
+                        <h2 class="font-bold uppercase tracking-wider text-xs">The Bioscience Challenge</h2>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">MD2 Sweetness Accumulation Rate</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        The premium export market demands MD2 Pineapples (*Ananas comosus*) to have a minimum Total Soluble Solids (TSS) value of <strong class="text-emerald-700">12°Brix</strong>. Harvesting too early results in sour, unacceptable fruit; harvesting too late induces rapid fermentation and physical damage during shipment. 
+                    </p>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        To optimize harvest scheduling, food technologists model TSS accumulation over ripening time (weeks post-anthesis). The **first derivative** \(f'(x)\) represents the instantaneous rate of sugar synthesis, marking the peak metabolic transition point crucial for planning cold-chain logistics.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Mathematical Modeling Card -->
+            <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-100">
+                <div class="flex items-center gap-2 text-emerald-700 mb-4">
+                    <i class="fa-solid fa-calculator text-lg"></i>
+                    <h2 class="font-bold uppercase tracking-wider text-xs">Mathematical Modeling & Differentiation</h2>
+                </div>
+                
+                <p class="text-sm text-slate-600 mb-4">
+                    TSS accumulation follows a logistic growth curve bounded between an initial base acidity phase and a natural physiological ceiling:
+                </p>
+
+                <!-- Equation Display Block -->
+                <div class="bg-slate-50 p-4 rounded-2xl border border-slate-100 text-center space-y-4">
+                    <div>
+                        <div class="text-xs text-slate-500 mb-1 font-semibold">TSS Accumulation Function \(f(x)\) [°Brix]</div>
+                        <div class="text-lg font-mono text-slate-900">
+                            $$f(x) = 4 + \frac{12}{1 + e^{-0.8(x - 17.5)}}$$
+                        </div>
+                    </div>
+                    <hr class="border-slate-200">
+                    <div>
+                        <div class="text-xs text-slate-500 mb-1 font-semibold">Instantaneous Rate of Sugar Accumulation \(f'(x)\) [°Brix/week]</div>
+                        <div class="text-lg font-mono text-emerald-800">
+                            $$f'(x) = \frac{9.6 \cdot e^{-0.8(x - 17.5)}}{(1 + e^{-0.8(x - 17.5)})^2}$$
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-4">
+                    <button id="toggleProofBtn" class="text-xs text-emerald-700 hover:text-emerald-800 font-semibold flex items-center gap-1 focus:outline-none">
+                        <span id="proofBtnText">Show Step-by-Step Mathematical Proof</span>
+                        <i id="proofBtnIcon" class="fa-solid fa-chevron-down transition-transform"></i>
+                    </button>
+                    
+                    <div id="proofContainer" class="hidden mt-3 p-4 bg-slate-50 rounded-xl border border-slate-100 text-xs text-slate-600 space-y-3 leading-relaxed">
+                        <p class="font-semibold text-slate-800">Applying the Chain & Quotient Rule:</p>
+                        <p>1. Let \(f(x) = 4 + 12 \cdot u(x)^{-1}\), where \(u(x) = 1 + e^{-0.8(x - 17.5)}\).</p>
+                        <p>2. Differentiating with respect to \(x\):
+                           $$f'(x) = 12 \cdot (-1) \cdot [u(x)]^{-2} \cdot \frac{d}{dx}[u(x)]$$
+                        </p>
+                        <p>3. Calculate the inner derivative using chain rule:
+                           $$\frac{d}{dx}[u(x)] = e^{-0.8(x - 17.5)} \cdot (-0.8) = -0.8e^{-0.8(x - 17.5)}$$
+                        </p>
+                        <p>4. Substitute step 3 into step 2:
+                           $$f'(x) = -12 \cdot [1 + e^{-0.8(x - 17.5)}]^{-2} \cdot [-0.8e^{-0.8(x - 17.5)}]$$
+                           $$f'(x) = \frac{9.6 \cdot e^{-0.8(x - 17.5)}}{(1 + e^{-0.8(x - 17.5)})^2}$$
+                        </p>
+                        <p class="text-emerald-800 font-medium">Biological significance: At the inflection point (\(x = 17.5\) weeks), the denominator becomes \((1+1)^2 = 4\), yielding the maximum accumulation speed of \(2.40\text{°Brix/week}\).</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- interactive Real-time Data Analytics Output -->
+            <div class="bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-3xl p-6 shadow-xl relative overflow-hidden border border-slate-700">
+                <div class="absolute right-0 top-0 opacity-10 text-emerald-400 p-4">
+                    <i class="fa-solid fa-seedling text-[8rem]"></i>
+                </div>
+                
+                <h3 class="text-sm font-semibold text-amber-400 uppercase tracking-widest mb-4">
+                    <i class="fa-solid fa-chart-line mr-2"></i>Interactive Analytical Output
+                </h3>
+
+                <div class="grid grid-cols-2 gap-4 mb-6">
+                    <div class="bg-white/5 p-3 rounded-2xl border border-white/10">
+                        <span class="text-slate-400 text-xs block mb-1">Ripening Progress</span>
+                        <div class="flex items-baseline gap-1">
+                            <span id="outputWeek" class="text-2xl font-bold font-mono">17.5</span>
+                            <span class="text-xs text-slate-300">Weeks</span>
+                        </div>
+                    </div>
+                    <div class="bg-white/5 p-3 rounded-2xl border border-white/10">
+                        <span class="text-slate-400 text-xs block mb-1">Color Index (LPNM)</span>
+                        <div class="flex items-center gap-2">
+                            <span id="outputColorIdx" class="text-2xl font-bold text-amber-300 font-mono">Index 3</span>
+                            <span id="outputColorVisual" class="w-4 h-4 rounded-full bg-yellow-400 border border-white/20"></span>
+                        </div>
+                    </div>
+                    <div class="bg-white/5 p-3 rounded-2xl border border-white/10">
+                        <span class="text-slate-400 text-xs block mb-1">Sugar Level \(f(x)\)</span>
+                        <div class="flex items-baseline gap-1">
+                            <span id="outputSugar" class="text-2xl font-bold font-mono text-emerald-400">10.00</span>
+                            <span class="text-xs text-emerald-300">°Brix</span>
+                        </div>
+                    </div>
+                    <div class="bg-white/5 p-3 rounded-2xl border border-white/10">
+                        <span class="text-slate-400 text-xs block mb-1">Accumulation Rate \(f'(x)\)</span>
+                        <div class="flex items-baseline gap-1">
+                            <span id="outputRate" class="text-2xl font-bold font-mono text-amber-400">2.40</span>
+                            <span class="text-xs text-amber-300">°Brix/Wk</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Layman Explanation Box -->
+                <div class="bg-white/5 rounded-2xl p-4 border border-white/10 text-xs text-slate-300 space-y-2">
+                    <span class="font-semibold text-white uppercase text-[10px] tracking-wider block text-amber-400">Physiological Interpretation</span>
+                    <p id="outputExplanation" class="leading-relaxed">
+                        At Week 17.5, the pineapple is transitioning into peak accumulation. Sugar is rushing into the cells at the fastest physiological rate of 2.40°Brix per week. Organic acids are rapidly breaking down, and cell division has ceased.
+                    </p>
+                    <p id="outputRecommendation" class="text-emerald-300 font-medium italic">
+                        Highly critical monitoring stage! Ensure correct nitrogen-potassium nutrient shifting.
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Right Column: Interactive Visualizer & Controller -->
+        <section class="lg:col-span-7 flex flex-col gap-6">
+            
+            <!-- Graphic Visualization Container -->
+            <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-100 flex-1 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-2">
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-chart-area text-emerald-700 text-lg"></i>
+                            <h2 class="text-lg font-bold text-slate-900">Dynamic Ripening Curve</h2>
+                        </div>
+                        <span class="text-xs bg-slate-100 text-slate-600 px-3 py-1 rounded-full font-medium">Click on graph to inspect point</span>
+                    </div>
+                    <p class="text-xs text-slate-500 mb-4">
+                        The green curve shows the sugar accumulation progress, and the dashed orange curve represents the instant maturation rate (derivative).
+                    </p>
+                </div>
+
+                <!-- Chart.js Container -->
+                <div class="relative w-full h-[320px] md:h-[380px] bg-slate-50 rounded-2xl border border-slate-100 p-2">
+                    <canvas id="ripeningChart"></canvas>
+                </div>
+
+                <!-- Simulation Control Panel -->
+                <div class="mt-6 pt-6 border-t border-slate-100">
+                    <div class="flex flex-col gap-4">
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm font-semibold text-slate-800 flex items-center gap-2">
+                                <i class="fa-regular fa-clock text-emerald-700"></i>
+                                Weeks After Anthesis (Ripening Phase)
+                            </span>
+                            <span id="sliderValue" class="bg-emerald-50 text-emerald-800 text-xs font-bold px-3 py-1 rounded-full">
+                                17.5 Weeks
+                            </span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <button id="playBtn" class="bg-emerald-700 hover:bg-emerald-800 text-white w-10 h-10 rounded-full flex items-center justify-center shadow-md transition-all shrink-0">
+                                <i id="playIcon" class="fa-solid fa-play"></i>
+                            </button>
+                            <input id="timeSlider" type="range" min="12.0" max="22.0" step="0.1" value="17.5" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-emerald-700">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Malaysian Agro-Product Tech Standard Guidelines -->
+            <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-100">
+                <div class="flex items-center gap-2 text-emerald-700 mb-4">
+                    <i class="fa-solid fa-award text-lg"></i>
+                    <h2 class="font-bold uppercase tracking-wider text-xs">Malaysian Export Standard Context</h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="p-3 bg-amber-50/50 rounded-2xl border border-amber-100">
+                        <span class="text-xs font-bold text-amber-800 block mb-1">LPNM Ripening Standard</span>
+                        <p class="text-[11px] leading-relaxed text-slate-600">
+                            <strong>Color Index 3:</strong> 1-2 eyes yellow. Essential target index for premium maritime exports (China/Japan) to survive container transit.
+                        </p>
+                    </div>
+                    <div class="p-3 bg-emerald-50/50 rounded-2xl border border-emerald-100">
+                        <span class="text-xs font-bold text-emerald-800 block mb-1">Acidity Balancing</span>
+                        <p class="text-[11px] leading-relaxed text-slate-600">
+                            Acidity transitions dynamically alongside sugar. The ratio of sugar-to-acid shapes the distinct fruitiness profile of Malaysian MD2 pineapples.
+                        </p>
+                    </div>
+                    <div class="p-3 bg-slate-50 rounded-2xl border border-slate-100">
+                        <span class="text-xs font-bold text-slate-800 block mb-1">Industrial Practice</span>
+                        <p class="text-[11px] leading-relaxed text-slate-600">
+                            Farms measure sugar accumulation over weeks using handheld digital refractometers. Derivative math maps the dynamic timeline behavior of whole blocks.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- References & Educational Context Footnote -->
+    <footer class="bg-slate-900 text-slate-400 py-8 px-6 border-t border-slate-800 text-xs">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start justify-between gap-6">
+            <div class="space-y-2 max-w-xl">
+                <p class="font-bold text-slate-300">Academic & Technical Reference Citations:</p>
+                <p class="leading-relaxed">
+                    1. <strong>Malaysian Pineapple Industry Board (MPIB / LPNM):</strong> Quality Standards and Ripening Indices Manual for MD2 Cultivar (Standard Industry Code LP/MD2/04).
+                </p>
+                <p class="leading-relaxed">
+                    2. <strong>MARDI (Malaysian Agricultural Research and Development Institute):</strong> Post-Harvest Physiological Changes and Organic Acid Profiles in Ripening MD2 Pineapples.
+                </p>
+            </div>
+            <div class="text-slate-500 self-end">
+                <p>&copy; 2026 SFP Agro Product Tech. Developed for Interactive Plant Physiology Systems.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Scripting & Math Operations -->
+    <script>
+        // Render math equations beautifully on page load using KaTeX
+        renderMathInElement(document.body, {
+            delimiters: [
+                {left: '$$', right: '$$', display: true},
+                {left: '\\(', right: '\\)', display: false},
+                {left: '\\[', right: '\\]', display: true}
+            ],
+            throwOnError : false
+        });
+
+        // Mathematical Constants and Equations
+        const BASE_SUGAR = 4.0; // Minimal Brix at early stages
+        const MAX_ACCUMULATED_SUGAR = 12.0; // The capacity threshold of the logistic curve
+        const INFLECTION_POINT = 17.5; // Midpoint in weeks where maturation peaks
+        const GROWTH_RATE = 0.8; // Maturation speed coefficient
+
+        // Calculate Sugar Level: f(x)
+        function calculateSugar(x) {
+            return BASE_SUGAR + (MAX_ACCUMULATED_SUGAR / (1 + Math.exp(-GROWTH_RATE * (x - INFLECTION_POINT))));
+        }
+
+        // Calculate Derivative: f'(x)
+        function calculateDerivative(x) {
+            const expTerm = Math.exp(-GROWTH_RATE * (x - INFLECTION_POINT));
+            const denominator = Math.pow(1 + expTerm, 2);
+            return (MAX_ACCUMULATED_SUGAR * GROWTH_RATE * expTerm) / denominator;
+        }
+
+        // Retrieve LPNM Color Index details based on ripening weeks
+        function getColorIndex(x) {
+            if (x < 14) return { index: "Index 1", desc: "All green, mature green", color: "bg-emerald-600" };
+            if (x < 16) return { index: "Index 2", desc: "Green trace, eyes starting to light up", color: "bg-lime-500" };
+            if (x < 18) return { index: "Index 3", desc: "1 to 2 yellow eyes showing", color: "bg-yellow-400" };
+            if (x < 19.5) return { index: "Index 4", desc: "3 to 4 yellow eyes showing", color: "bg-amber-400" };
+            if (x < 21) return { index: "Index 5", desc: "5 to 6 yellow eyes showing", color: "bg-amber-500" };
+            return { index: "Index 6", desc: "Fully golden orange-yellow fruit", color: "bg-orange-500" };
+        }
+
+        // Generate dynamic description statements for the interactive section
+        function getExplanation(x, fx, dfx) {
+            let desc = "";
+            let rec = "";
+            
+            if (x < 15) {
+                desc = `At week ${x.toFixed(1)}, sugar synthesis is slow (${dfx.toFixed(2)} °Brix/week) because the fruit is relying on starch degradation pathways. The juice acidity level remains high due to persistent malic and citric acid stores.`;
+                rec = "Harvest status: Premature. Strictly unacceptable for premium export markets.";
+            } else if (x < 18) {
+                desc = `At week ${x.toFixed(1)}, the maturation rate is rocketing rapidly towards its biological peak! Sugar concentration increases significantly by ${dfx.toFixed(2)} °Brix per week. Standard physiological indicators mark high respiratory activity.`;
+                rec = "Harvest status: Transition window. Perfect target for global export logistics.";
+            } else if (x < 20) {
+                desc = `At week ${x.toFixed(1)}, the sugar content is approaching a peak plateau (${fx.toFixed(2)} °Brix). The maturation derivative is dropping to ${dfx.toFixed(2)} °Brix/week, signifying the gradual exhaustion of translocated sucrose.`;
+                rec = "Harvest status: Immediate local processing or regional fresh-market sale.";
+            } else {
+                desc = `At week ${x.toFixed(1)}, biological saturation is complete. Accumulation speed is practically zero (${dfx.toFixed(2)} °Brix/week). High risk of cellular lysis, tissue softening, and fruit rot.`;
+                rec = "Harvest status: Overripe. Prone to industrial discard or quick processing.";
+            }
+
+            return { desc, rec };
+        }
+
+        // Initialize Plotting Arrays
+        const labels = [];
+        const sugarData = [];
+        const derivativeData = [];
+        for (let i = 12; i <= 22; i += 0.1) {
+            labels.push(parseFloat(i.toFixed(1)));
+            sugarData.push(calculateSugar(i));
+            derivativeData.push(calculateDerivative(i));
+        }
+
+        // Chart.js Setup
+        const ctx = document.getElementById('ripeningChart').getContext('2d');
+        const ripeningChart = new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: labels,
+                datasets: [
+                    {
+                        label: "TSS Sugar Level f(x) (°Brix)",
+                        data: sugarData,
+                        borderColor: '#059669', // Emerald
+                        backgroundColor: 'rgba(5, 150, 105, 0.1)',
+                        borderWidth: 3,
+                        yAxisID: 'ySugar',
+                        fill: true,
+                        tension: 0.1
+                    },
+                    {
+                        label: "Maturation Rate f'(x) (°Brix/Wk)",
+                        data: derivativeData,
+                        borderColor: '#f59e0b', // Amber
+                        backgroundColor: 'rgba(245, 158, 11, 0.05)',
+                        borderDash: [5, 5],
+                        borderWidth: 2,
+                        yAxisID: 'yRate',
+                        tension: 0.1
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                interaction: {
+                    mode: 'index',
+                    intersect: false,
+                },
+                scales: {
+                    x: {
+                        title: {
+                            display: true,
+                            text: 'Weeks After Anthesis (Ripening Timeline)',
+                            color: '#475569',
+                            font: { size: 11, weight: 'bold' }
+                        },
+                        grid: { color: 'rgba(0, 0, 0, 0.03)' }
+                    },
+                    ySugar: {
+                        type: 'linear',
+                        display: true,
+                        position: 'left',
+                        title: {
+                            display: true,
+                            text: 'Total Soluble Solids (TSS / °Brix)',
+                            color: '#059669',
+                            font: { size: 11, weight: 'bold' }
+                        },
+                        min: 3,
+                        max: 17,
+                        grid: { color: 'rgba(0, 0, 0, 0.05)' }
+                    },
+                    yRate: {
+                        type: 'linear',
+                        display: true,
+                        position: 'right',
+                        title: {
+                            display: true,
+                            text: 'Accumulation Derivative f\'(x) (°Brix/week)',
+                            color: '#f59e0b',
+                            font: { size: 11, weight: 'bold' }
+                        },
+                        min: 0,
+                        max: 3.0,
+                        grid: { drawOnChartArea: false } // Avoid double lines
+                    }
+                },
+                plugins: {
+                    legend: {
+                        position: 'top',
+                        labels: {
+                            font: { size: 10, family: 'Plus Jakarta Sans' },
+                            usePointStyle: true,
+                            boxWidth: 6
+                        }
+                    },
+                    tooltip: {
+                        enabled: true,
+                        callbacks: {
+                            label: function(context) {
+                                let label = context.dataset.label || '';
+                                if (label) {
+                                    label += ': ';
+                                }
+                                if (context.parsed.y !== null) {
+                                    label += context.parsed.y.toFixed(2);
+                                }
+                                return label;
+                            }
+                        }
+                    }
+                }
+            }
+        });
+
+        // Interactive UI Functionality
+        const timeSlider = document.getElementById('timeSlider');
+        const sliderValueDisplay = document.getElementById('sliderValue');
+        
+        const outputWeek = document.getElementById('outputWeek');
+        const outputColorIdx = document.getElementById('outputColorIdx');
+        const outputColorVisual = document.getElementById('outputColorVisual');
+        const outputSugar = document.getElementById('outputSugar');
+        const outputRate = document.getElementById('outputRate');
+        const outputExplanation = document.getElementById('outputExplanation');
+        const outputRecommendation = document.getElementById('outputRecommendation');
+
+        // Update analytical data displays
+        function updateDashboard(weekVal) {
+            const fx = calculateSugar(weekVal);
+            const dfx = calculateDerivative(weekVal);
+            const colorIdxObj = getColorIndex(weekVal);
+            const textExpl = getExplanation(weekVal, fx, dfx);
+
+            // Update DOM Elements
+            sliderValueDisplay.textContent = `${weekVal.toFixed(1)} Weeks`;
+            outputWeek.textContent = weekVal.toFixed(1);
+            
+            outputColorIdx.textContent = colorIdxObj.index;
+            outputColorVisual.className = `w-5 h-5 rounded-full border border-white/20 shadow-md ${colorIdxObj.color}`;
+            
+            outputSugar.textContent = fx.toFixed(2);
+            outputRate.textContent = dfx.toFixed(2);
+            
+            outputExplanation.textContent = textExpl.desc;
+            outputRecommendation.textContent = textExpl.rec;
+
+            // Highlight in Plot
+            updateChartHighlight(weekVal);
+        }
+
+        // Add custom visual lines on the active target coordinate 
+        let verticalLinePlugin = {
+            id: 'verticalLine',
+            afterDraw: function(chart) {
+                if (chart.activeValue) {
+                    const ctx = chart.ctx;
+                    const xAxis = chart.scales.x;
+                    const yAxisS = chart.scales.ySugar;
+                    const yAxisR = chart.scales.yRate;
+                    
+                    const xPixel = xAxis.getPixelForValue(chart.activeValue);
+                    
+                    // Draw intersecting line
+                    ctx.save();
+                    ctx.beginPath();
+                    ctx.moveTo(xPixel, yAxisS.top);
+                    ctx.lineTo(xPixel, yAxisS.bottom);
+                    ctx.lineWidth = 1.5;
+                    ctx.strokeStyle = '#64748b';
+                    ctx.setLineDash([3, 3]);
+                    ctx.stroke();
+                    ctx.restore();
+                }
+            }
+        };
+        Chart.register(verticalLinePlugin);
+
+        function updateChartHighlight(weekVal) {
+            ripeningChart.activeValue = weekVal;
+            ripeningChart.draw();
+        }
+
+        // Add Click Interactivity Directly on the Chart Area
+        document.getElementById('ripeningChart').onclick = function(evt) {
+            const points = ripeningChart.getElementsAtEventForMode(evt, 'index', { intersect: false }, true);
+            if (points.length) {
+                const activeIndex = points[0].index;
+                const weekVal = parseFloat(labels[activeIndex]);
+                timeSlider.value = weekVal;
+                updateDashboard(weekVal);
+            }
+        };
+
+        // Handle Manual Slider Event
+        timeSlider.addEventListener('input', (e) => {
+            updateDashboard(parseFloat(e.target.value));
+        });
+
+        // Animation Loop Control
+        let isPlaying = false;
+        let animationFrame;
+        const playBtn = document.getElementById('playBtn');
+        const playIcon = document.getElementById('playIcon');
+
+        function togglePlay() {
+            isPlaying = !isPlaying;
+            if (isPlaying) {
+                playIcon.className = "fa-solid fa-pause";
+                playBtn.classList.replace("bg-emerald-700", "bg-red-600");
+                animateTimeline();
+            } else {
+                playIcon.className = "fa-solid fa-play";
+                playBtn.classList.replace("bg-red-600", "bg-emerald-700");
+                cancelAnimationFrame(animationFrame);
+            }
+        }
+
+        function animateTimeline() {
+            let currentVal = parseFloat(timeSlider.value);
+            currentVal += 0.05;
+            if (currentVal > 22.0) {
+                currentVal = 12.0; // Wrap around loop
+            }
+            timeSlider.value = currentVal.toFixed(2);
+            updateDashboard(currentVal);
+            
+            if (isPlaying) {
+                animationFrame = requestAnimationFrame(animateTimeline);
+            }
+        }
+
+        playBtn.addEventListener('click', togglePlay);
+
+        // Show/Hide Step-by-Step Proof
+        const toggleProofBtn = document.getElementById('toggleProofBtn');
+        const proofContainer = document.getElementById('proofContainer');
+        const proofBtnText = document.getElementById('proofBtnText');
+        const proofBtnIcon = document.getElementById('proofBtnIcon');
+
+        toggleProofBtn.addEventListener('click', () => {
+            const isHidden = proofContainer.classList.contains('hidden');
+            if (isHidden) {
+                proofContainer.classList.remove('hidden');
+                proofBtnText.textContent = "Hide Step-by-Step Mathematical Proof";
+                proofBtnIcon.classList.add('rotate-180');
+            } else {
+                proofContainer.classList.add('hidden');
+                proofBtnText.textContent = "Show Step-by-Step Mathematical Proof";
+                proofBtnIcon.classList.remove('rotate-180');
+            }
+        });
+
+        // Set Default Selection State
+        updateDashboard(17.5);
+
+    </script>
+</body>
+</html>
